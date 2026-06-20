@@ -1,0 +1,26 @@
+{
+  "name": "Laporan Bulanan Penjaga Sekolah",
+  "short_name": "Laporan",
+  "description": "Aplikasi Laporan Bulanan Penjaga Sekolah UPTD SD INPRES EIMAU",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f6f9",
+  "theme_color": "#0d6efd",
+  "lang": "id-ID",
+  "icons": [
+    {
+      "src": "assets/favicon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/favicon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
