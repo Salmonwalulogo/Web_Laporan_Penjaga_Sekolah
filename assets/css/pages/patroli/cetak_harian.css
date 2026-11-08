@@ -1,0 +1,153 @@
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            color: #000;
+            background: #fff;
+            padding: 20mm 20mm 15mm 20mm;
+            font-size: 12pt;
+            line-height: 1.5;
+        }
+
+        /* Kop Surat */
+        .kop-surat {
+            text-align: center;
+            border-bottom: 3px double #000;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        .kop-surat h1 {
+            font-size: 18pt;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 4px;
+        }
+        .kop-surat h2 {
+            font-size: 14pt;
+            font-weight: normal;
+            margin-bottom: 4px;
+        }
+        .kop-surat p {
+            font-size: 11pt;
+            font-style: italic;
+        }
+
+        /* Judul Laporan */
+        .judul-laporan {
+            text-align: center;
+            margin: 20px 0;
+        }
+        .judul-laporan h3 {
+            font-size: 14pt;
+            text-transform: uppercase;
+            text-decoration: underline;
+            margin-bottom: 5px;
+        }
+        .judul-laporan p {
+            font-size: 11pt;
+        }
+
+        /* Info Laporan */
+        .info-laporan {
+            margin-bottom: 20px;
+            font-size: 11pt;
+        }
+        .info-laporan table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        .info-laporan td {
+            padding: 4px 8px;
+            vertical-align: top;
+        }
+        .info-laporan td:first-child {
+            width: 140px;
+            font-weight: bold;
+        }
+        .info-laporan td:nth-child(2) {
+            width: 15px;
+        }
+
+        /* Tabel Data */
+        .tabel-laporan {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+            font-size: 11pt;
+        }
+        .tabel-laporan th,
+        .tabel-laporan td {
+            border: 1px solid #000;
+            padding: 8px 10px;
+            vertical-align: top;
+        }
+        .tabel-laporan th {
+            background: #e0e0e0;
+            font-weight: bold;
+            text-align: center;
+            text-transform: uppercase;
+            font-size: 10pt;
+        }
+        .tabel-laporan td {
+            text-align: left;
+        }
+        .tabel-laporan .no { text-align: center; width: 40px; }
+        .tabel-laporan .tanggal { width: 130px; }
+        .tabel-laporan .lokasi { width: 180px; }
+        .tabel-laporan .status { width: 100px; text-align: center; }
+
+        /* Tanda Tangan */
+        .ttd-section {
+            margin-top: 40px;
+            display: flex;
+            justify-content: space-between;
+            page-break-inside: avoid;
+        }
+        .ttd-box {
+            width: 45%;
+            text-align: center;
+        }
+        .ttd-box .jabatan {
+            font-size: 11pt;
+            margin-bottom: 60px;
+        }
+        .ttd-box .nama {
+            font-weight: bold;
+            text-decoration: underline;
+            font-size: 12pt;
+            margin-bottom: 4px;
+        }
+        .ttd-box .nip {
+            font-size: 11pt;
+        }
+
+        /* Print Button (hidden saat print) */
+        .print-actions {
+            text-align: center;
+            margin: 20px 0;
+            padding: 15px;
+            background: #f0f0f0;
+            border-radius: 8px;
+        }
+        .print-actions button {
+            padding: 10px 24px;
+            margin: 0 8px;
+            font-size: 14px;
+            font-weight: 600;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+        .btn-print { background: #22c55e; color: #fff; }
+        .btn-back  { background: #64748b; color: #fff; }
+
+        @media print {
+            body { padding: 15mm 15mm 10mm 15mm; }
+            .print-actions { display: none !important; }
+            @page { size: A4; margin: 0; }
+        }
+    
+
+.extracted-style-1 { text-align: center; padding: 40px; border: 1px dashed #000; margin: 20px 0; }
+
+.extracted-style-2 { font-size: 12pt; }

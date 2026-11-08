@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="logo-title">
+  <title id="logo-title">Logo Penjaga Sekolah</title>
+  <defs>
+    <linearGradient id="background" x1="24" y1="16" x2="232" y2="240" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#172554"/>
+      <stop offset="1" stop-color="#0b1220"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="76" y1="45" x2="179" y2="213" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#60a5fa"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+    <linearGradient id="roof" x1="90" y1="86" x2="164" y2="149" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f8fafc"/>
+      <stop offset="1" stop-color="#cbd5e1"/>
+    </linearGradient>
+    <filter id="shadow" x="30" y="24" width="196" height="218" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="70" fill="url(#background)"/>
+  <path d="M128 35 196 60v58c0 49-28 79-68 104-40-25-68-55-68-104V60l68-25Z" fill="#60a5fa" opacity=".23" filter="url(#shadow)"/>
+  <path d="M128 39 190 62v55c0 45-25 73-62 97-37-24-62-52-62-97V62l62-23Z" fill="url(#shield)" stroke="#bfdbfe" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M128 56 174 73v44c0 34-18 57-46 76-28-19-46-42-46-76V73l46-17Z" fill="#10203d" stroke="#1e3a8a" stroke-width="3" stroke-linejoin="round"/>
+  <path d="m88 104 40-23 40 23-40 23-40-23Z" fill="url(#roof)" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M97 113v37c0 4 2 7 6 9l25 15 25-15c4-2 6-5 6-9v-37l-31 18-31-18Z" fill="#f8fafc"/>
+  <path d="M121 135h14v22h-14z" fill="#2563eb"/>
+  <path d="M103 132h9v8h-9zm41 0h9v8h-9z" fill="#38bdf8"/>
+  <path d="m105 171 15 14 32-32" fill="none" stroke="#34d399" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

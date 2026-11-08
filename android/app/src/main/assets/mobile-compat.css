@@ -1,0 +1,175 @@
+@media screen and (max-width: 768px) {
+    body.app-drawer-open {
+        overflow: hidden !important;
+    }
+
+    .content {
+        box-sizing: border-box !important;
+        width: 100% !important;
+        min-width: 0 !important;
+        margin-left: 0 !important;
+        padding: 76px 16px 28px !important;
+        overflow-x: hidden;
+    }
+
+    .sidebar {
+        position: fixed !important;
+        z-index: 1001 !important;
+        top: 0 !important;
+        left: 0 !important;
+        width: min(86vw, 320px) !important;
+        max-width: 320px;
+        height: 100vh !important;
+        height: 100dvh !important;
+        padding-top: calc(64px + env(safe-area-inset-top, 0px)) !important;
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        transform: translateX(-105%);
+        transition: transform 240ms ease;
+    }
+
+    .sidebar.app-mobile-open {
+        transform: translateX(0);
+    }
+
+    #app-mobile-backdrop {
+        position: fixed;
+        z-index: 1000;
+        inset: 0;
+        background: rgba(3, 7, 18, .68);
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 200ms ease;
+    }
+
+    #app-mobile-backdrop.is-visible {
+        opacity: 1;
+        pointer-events: auto;
+    }
+
+    #app-mobile-menu {
+        position: fixed;
+        z-index: 1003;
+        top: calc(12px + env(safe-area-inset-top, 0px));
+        left: 12px;
+        display: inline-flex;
+        width: 46px;
+        height: 46px;
+        align-items: center;
+        justify-content: center;
+        border: 1px solid rgba(125, 160, 255, .3);
+        border-radius: 14px;
+        background: linear-gradient(145deg, #253659, #171f33);
+        box-shadow: 0 8px 24px rgba(37, 99, 235, .2);
+        color: #fff;
+        font: inherit;
+        font-size: 21px;
+        cursor: pointer;
+        -webkit-tap-highlight-color: transparent;
+    }
+
+    .topbar,
+    .page-header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .topbar h1,
+    .content > h1,
+    .page-header h1 {
+        max-width: 100%;
+        font-size: clamp(22px, 6vw, 30px);
+        line-height: 1.25;
+        overflow-wrap: anywhere;
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 12px !important;
+    }
+
+    .cards > .card {
+        min-width: 0;
+        padding: 16px 12px;
+        overflow-wrap: anywhere;
+    }
+
+    .dashboard-grid {
+        grid-template-columns: minmax(0, 1fr) !important;
+        gap: 14px;
+    }
+
+    .chart-box,
+    .info-box,
+    .form-box,
+    .form-card,
+    .table-container {
+        box-sizing: border-box;
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    .table-container {
+        overflow-x: auto !important;
+        overscroll-behavior-x: contain;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .table-container table,
+    .content > table {
+        width: max-content;
+        min-width: 620px;
+    }
+
+    .form-control,
+    .form-card input,
+    .form-card select,
+    .form-card textarea,
+    .btn,
+    button {
+        max-width: 100%;
+        font-size: 16px;
+    }
+
+    .form-control,
+    .form-card input,
+    .form-card select,
+    .form-card textarea {
+        min-height: 44px;
+    }
+
+    .btn,
+    button {
+        min-height: 44px;
+    }
+
+    .profile-card {
+        flex-direction: column;
+        gap: 20px;
+        padding: 18px;
+    }
+
+    .content img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    @media (max-width: 380px) {
+        .cards {
+            grid-template-columns: minmax(0, 1fr) !important;
+        }
+
+        .content {
+            padding-right: 12px !important;
+            padding-left: 12px !important;
+        }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .sidebar,
+        #app-mobile-backdrop {
+            transition: none;
+        }
+    }
+}

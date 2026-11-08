@@ -1,0 +1,14 @@
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(?:android|\.git|\.github|\.vscode)(?:/|$) - [F,L,NC]
+
+    RewriteCond %{HTTPS} !=on
+    RewriteCond %{HTTP_HOST} ^salmon\.gamer\.gd$ [NC]
+    RewriteRule ^ https://salmon.gamer.gd%{REQUEST_URI} [R=301,L,NE]
+</IfModule>
+
+<FilesMatch "(?i)(^\.|\.env$|\.(sql|log|bak|old|orig|swp)$)">
+    Require all denied
+</FilesMatch>

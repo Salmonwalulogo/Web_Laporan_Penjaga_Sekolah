@@ -1,0 +1,30 @@
+# Environment and credentials
+.env
+.env.*
+!.env.example
+
+# User uploads and database dumps
+/uploads/*
+!/uploads/.htaccess
+*.sql
+*.log
+*.bak
+
+# Android builds and signing material
+*.jks
+*.keystore
+*.pem
+*.p12
+*.pfx
+*.key
+*.apk
+*.aab
+/android/local.properties
+/android/signing.properties
+/android/keystore.properties
+/android/key.properties
+/android/.gradle/
+/android/**/build/
+
+# IDE
+/.vscode/

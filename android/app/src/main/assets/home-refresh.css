@@ -1,0 +1,77 @@
+body:has(.navbar):not(:has(.hero-visual)) {
+    background:
+        radial-gradient(ellipse at 86% 12%, rgba(37, 99, 235, .2), transparent 34%),
+        radial-gradient(ellipse at 7% 54%, rgba(14, 165, 233, .1), transparent 36%),
+        #0b1220 !important;
+}
+
+body:has(.navbar):not(:has(.hero-visual)) .navbar {
+    background: rgba(8, 15, 29, .82) !important;
+    border-bottom: 1px solid rgba(148, 163, 184, .14) !important;
+    box-shadow: 0 12px 40px rgba(2, 6, 23, .18);
+    backdrop-filter: blur(18px);
+}
+
+body:has(.navbar):not(:has(.hero-visual)) .hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background:
+        radial-gradient(ellipse at 78% 30%, rgba(37, 99, 235, .13), transparent 42%),
+        linear-gradient(180deg, rgba(15, 23, 42, .12), rgba(11, 18, 32, .62));
+}
+
+body:has(.navbar):not(:has(.hero-visual)) .hero::before {
+    position: absolute;
+    z-index: -1;
+    inset: 12% 4% auto auto;
+    width: clamp(82px, 20vw, 142px);
+    aspect-ratio: 1;
+    content: "";
+    background: url("/assets/images/logo-penjaga.svg") center / contain no-repeat;
+    opacity: .7;
+    filter: drop-shadow(0 18px 34px rgba(37, 99, 235, .42));
+    animation: app-emblem-float 5s ease-in-out infinite;
+}
+
+body:has(.navbar):not(:has(.hero-visual)) .hero-badge {
+    color: #a7f3d0 !important;
+    border-color: rgba(52, 211, 153, .24) !important;
+    background: rgba(16, 185, 129, .1) !important;
+    box-shadow: 0 8px 26px rgba(16, 185, 129, .08);
+}
+
+body:has(.navbar):not(:has(.hero-visual)) .hero h1 {
+    background-image: linear-gradient(112deg, #f8fafc 10%, #bfdbfe 55%, #60a5fa 100%) !important;
+    letter-spacing: -.045em;
+    text-wrap: balance;
+}
+
+body:has(.navbar):not(:has(.hero-visual)) .hero-buttons .btn-primary {
+    background: linear-gradient(125deg, #38bdf8, #2563eb 60%, #4f46e5) !important;
+    box-shadow: 0 12px 32px rgba(37, 99, 235, .3);
+}
+
+body:has(.navbar):not(:has(.hero-visual)) .feature-card,
+body:has(.navbar):not(:has(.hero-visual)) .stat-card {
+    border-color: rgba(148, 163, 184, .16) !important;
+    background: linear-gradient(145deg, rgba(31, 42, 63, .96), rgba(15, 23, 42, .97)) !important;
+    box-shadow: 0 16px 38px rgba(2, 6, 23, .2), inset 0 1px rgba(255, 255, 255, .04);
+}
+
+body:has(.navbar):not(:has(.hero-visual)) .feature-card:active,
+body:has(.navbar):not(:has(.hero-visual)) .stat-card:active {
+    transform: scale(.98);
+    border-color: rgba(96, 165, 250, .48) !important;
+}
+
+@keyframes app-emblem-float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    body:has(.navbar):not(:has(.hero-visual)) .hero::before {
+        animation: none;
+    }
+}
