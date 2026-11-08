@@ -1,0 +1,168 @@
+/* =========================
+   GLOBAL
+========================= */
+
+body{
+    background:#f4f6f9;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+h2{
+    font-weight:bold;
+}
+
+/* =========================
+   LOGIN
+========================= */
+
+#loginPage{
+    margin-top:80px;
+}
+
+#loginPage .card{
+    border:none;
+    border-radius:15px;
+}
+
+#loginPage .card-header{
+    background:#0d6efd;
+    color:white;
+    border-radius:15px 15px 0 0;
+}
+
+#loginPage .btn{
+    border-radius:10px;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar{
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.navbar-brand{
+    font-weight:bold;
+}
+
+/* =========================
+   CARD
+========================= */
+
+.card{
+    border:none;
+    border-radius:15px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.08);
+}
+
+.card-header{
+    background:#0d6efd;
+    color:white;
+    font-weight:bold;
+    border-radius:15px 15px 0 0 !important;
+}
+
+/* =========================
+   FORM
+========================= */
+
+.form-control{
+    border-radius:10px;
+}
+
+.btn{
+    border-radius:10px;
+}
+
+/* =========================
+   STATISTIK
+========================= */
+
+#totalKegiatan{
+    color:#0d6efd;
+    font-size:40px;
+    font-weight:bold;
+}
+
+#bulanAktif{
+    color:#198754;
+    font-weight:bold;
+}
+
+/* =========================
+   TABLE
+========================= */
+
+.table{
+    background:white;
+}
+
+.table thead{
+    background:#0d6efd;
+    color:white;
+}
+
+.table th{
+    text-align:center;
+}
+
+.table td{
+    vertical-align:middle;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.btn-success{
+    font-weight:bold;
+}
+
+.btn-danger{
+    font-weight:bold;
+}
+
+.btn-primary{
+    font-weight:bold;
+}
+
+/* =========================
+   PRINT
+========================= */
+
+@media print{
+
+    .navbar,
+    .btn,
+    .card-header,
+    #loginPage{
+        display:none !important;
+    }
+
+    body{
+        background:white;
+    }
+
+    .card{
+        box-shadow:none;
+        border:none;
+    }
+
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:768px){
+
+    h2{
+        font-size:22px;
+    }
+
+    .table{
+        font-size:12px;
+    }
+
+}
